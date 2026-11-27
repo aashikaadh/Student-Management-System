@@ -1,0 +1,112 @@
+﻿@model Vedas_College.Models.StudentModel
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+
+<div class="container mt-5">
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<div class="card p-4">
+
+<h2 class="text-center text-primary mb-4">
+Edit Student
+</h2>
+
+<form asp-action="Edit">
+
+<input type="hidden" asp-for="Roll"/>
+
+<div class="mb-3">
+<label asp-for="Name"></label>
+<input asp-for="Name" class="form-control"/>
+</div>
+
+<div class="mb-3">
+<label asp-for="Address"></label>
+<input asp-for="Address" class="form-control"/>
+</div>
+
+<div class="mb-3">
+<label asp-for="Semester"></label>
+<input asp-for="Semester" class="form-control"/>
+</div>
+
+<div class="mb-3">
+<label asp-for="Faculty"></label>
+<input asp-for="Faculty" class="form-control"/>
+</div>
+
+<div class="mb-3">
+<label asp-for="College"></label>
+<input asp-for="College" class="form-control"/>
+</div>
+
+<input type="submit"
+value="Save Changes"
+class="btn btn-warning w-100"/>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+
+
+@* 
+
+<h1>Edit</h1>
+
+<h4>StudentModel</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Roll" />
+            <div class="form-group">
+                <label asp-for="Name" class="control-label"></label>
+                <input asp-for="Name" class="form-control" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Address" class="control-label"></label>
+                <input asp-for="Address" class="form-control" />
+                <span asp-validation-for="Address" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Semester" class="control-label"></label>
+                <input asp-for="Semester" class="form-control" />
+                <span asp-validation-for="Semester" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Faculty" class="control-label"></label>
+                <input asp-for="Faculty" class="form-control" />
+                <span asp-validation-for="Faculty" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="College" class="control-label"></label>
+                <input asp-for="College" class="form-control" />
+                <span asp-validation-for="College" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div> *@
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

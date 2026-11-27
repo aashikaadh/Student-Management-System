@@ -1,0 +1,148 @@
+﻿@model IEnumerable<Vedas_College.Models.StudentModel>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+
+<div class="container mt-5">
+
+    <div class="card shadow p-4">
+
+        <h2 class="text-center text-primary mb-4">
+            Student Management System
+        </h2>
+
+        <p>
+            <a asp-action="Create" class="btn btn-success">
+                + Add New Student
+            </a>
+        </p>
+
+        <table class="table table-bordered table-hover table-striped text-center">
+
+            <thead class="table-dark">
+
+                <tr>
+                    <th>Name</th>
+                    <th>Address</th>
+                    <th>Semester</th>
+                    <th>Faculty</th>
+                    <th>College</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                @foreach (var item in Model)
+                {
+                    <tr>
+
+                        <td>@item.Name</td>
+
+                        <td>@item.Address</td>
+
+                        <td>@item.Semester</td>
+
+                        <td>@item.Faculty</td>
+
+                        <td>@item.College</td>
+
+                        <td>
+
+                            <a asp-action="Edit"
+                               asp-route-id="@item.Roll"
+                               class="btn btn-warning btn-sm">
+                                Edit
+                            </a>
+
+                            <a asp-action="Details"
+                               asp-route-id="@item.Roll"
+                               class="btn btn-info btn-sm">
+                                Details
+                            </a>
+
+                            <a asp-action="Delete"
+                               asp-route-id="@item.Roll"
+                               class="btn btn-danger btn-sm">
+                                Delete
+                            </a>
+
+                        </td>
+
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@* <h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Address)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Semester)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Faculty)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.College)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Address)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Semester)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Faculty)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.College)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Roll">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Roll">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Roll">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table> *@
